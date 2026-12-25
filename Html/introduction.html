@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<!-- Learn how to use HTML and JavaScript in a browser simply -->
+<!-- Path: Our Journey to HTML as a beginner. -->
+<!-- Snippet: introduction.html -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Introduction</title>
+    <style>
+        body {
+            background: #1e1e1e;
+            color: #e6e6e6;
+            font-family: monospace;
+            font-size: 18px;
+            padding: 24px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Our text appears in this box -->
+    <pre id="output"></pre>
+
+    <script>
+        // HTML shows text. JavaScript makes it change over time.
+
+        // A small helper so the main function stays easy to read
+        function wait(ms) {
+            return new Promise((resolve) => setTimeout(resolve, ms));
+        }
+
+        async function main() {
+            const output = document.getElementById("output");
+
+            // Add one line to the page
+            function print(line) {
+                output.textContent += line + "\n";
+            }
+
+            const me = "Trizon";
+            const her = "Mey";
+
+            print(`Hellooo, I'm ${me} an aspiring software developer & engineer`);
+            await wait(4000);
+            print("I'm learning HTML, Rust, Java i'm still bad");
+            await wait(4000);
+            print("This is written in HTML.");
+            await wait(3000);
+            print("HTML is not perfect but my wife is!");
+            await wait(3200);
+            print("I'm getting too carried away lol");
+            await wait(2800);
+
+            print(`${her} aku cinta kamu!`);
+            await wait(1900);
+            print("ma very beautiful girl! \u2661");
+            await wait(2500);
+            // Kiss loop hehe
+            for (let i = 0; i < 6; i++) {
+                print("mwahh");
+                await wait(500);
+            }
+        }
+
+        main();
+    </script>
+</body>
+</html>
